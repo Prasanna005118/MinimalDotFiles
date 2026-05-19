@@ -60,6 +60,12 @@ gsettings set org.gnome.desktop.interface icon-theme "Papirus-Dark"
 
 gsettings set org.gnome.desktop.interface cursor-theme "Bibata-Modern-Ice"
 
+echo "==> Installing wallpapers..."
+
+mkdir -p "$HOME/Pictures/Wallpapers"
+
+cp -rn "$DOTFILES_DIR/wallpapers/"* "$HOME/Pictures/Wallpapers/" || true
+
 echo "==> Done."
 
 echo "Reboot recommended."
