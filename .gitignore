@@ -1,0 +1,20 @@
+# Generated theme files
+.config/hypr/colors.conf
+.config/hypr/hyprlock-colors.conf
+
+.config/waybar/colors.css
+.config/swaync/colors.css
+.config/wlogout/colors.css
+
+.config/rofi/shared/colors.rasi
+.config/rofi/images/current_wallpaper.png
+
+# Cache
+.cache/
+
+# Editor metadata
+.vscode/
+
+# OS junk
+.DS_Store
+EOF
