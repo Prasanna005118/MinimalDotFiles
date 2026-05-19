@@ -1,0 +1,30 @@
+/* Base semantic colors */
+
+@define-color background {{colors.background.default.hex}};
+@define-color foreground {{colors.on_background.default.hex}};
+
+@define-color surface {{colors.surface.default.hex}};
+@define-color surface-alt {{colors.surface_container.default.hex}};
+
+@define-color primary {{colors.primary.default.hex}};
+@define-color secondary {{colors.secondary.default.hex}};
+
+@define-color error {{colors.error.default.hex}};
+
+/* SwayNC aliases */
+
+@define-color noti-bg {{colors.background.default.hex}};
+@define-color noti-fg {{colors.on_background.default.hex}};
+@define-color accent {{colors.primary.default.hex}};
+
+/* Nova compatibility */
+
+@define-color text @foreground;
+
+@define-color background-alt alpha(@surface, .75);
+
+@define-color selected @primary;
+
+@define-color hover alpha(@secondary, .35);
+
+@define-color urgent @error;

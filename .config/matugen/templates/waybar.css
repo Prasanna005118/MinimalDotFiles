@@ -1,0 +1,11 @@
+@define-color bg0 {{colors.background.default.hex}};
+@define-color bg1 {{colors.surface.default.hex}};
+@define-color bg2 {{colors.surface_container.default.hex}};
+
+@define-color fg {{colors.on_background.default.hex}};
+
+@define-color blue {{colors.primary.default.hex}};
+@define-color purple {{colors.secondary.default.hex}};
+@define-color red {{colors.error.default.hex}};
+@define-color green {{colors.tertiary.default.hex}};
+@define-color yellow {{colors.secondary.default.hex}};

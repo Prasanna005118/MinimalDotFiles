@@ -1,0 +1,72 @@
+@import "colors.css";
+
+*{
+    all: unset;
+    font-family: "JetBrainsMono Nerd Font Mono", "Rubik";
+
+}
+
+tooltip {
+    background-color: @bg1;
+    color: @fg;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 80px;
+}
+
+.modules-center{
+    background-color: @bg1;
+    padding: 6px 18px;
+    border-radius: 99px;
+    color: @fg;
+}
+
+#clock{
+    font-weight: 500;
+}
+#workspaces{
+    background-color: @bg2;
+    padding: 2px 8px;
+    margin: 2px 0;
+    border-radius: 99px;
+}
+
+#workspaces button{
+    background-color: @bg3;
+    padding: 2px 4px;
+    border-radius: 99px;
+    margin: 0 2px;
+    transition: all 300ms ease-in-out;
+    min-width: 20px
+}
+
+#workspaces button.active {
+    background-color: @green;
+    min-width: 1.7rem;
+}
+
+#workspaces button.empty{
+    color: @grey0;
+}
+
+#battery {
+    background-color: @green;
+    margin: 6px 0;
+    padding: 0 4px;
+    border-radius: 99px;
+    font-weight: 500;
+    color: @bg1;
+    letter-spacing: -1px;
+}
+
+#battery.warning{
+    background-color: @yellow;
+}
+
+#battery.critical{
+    background-color: @red;
+}
+
+#pulseaudio {
+    font-size: 15px;
+}

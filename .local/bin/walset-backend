@@ -1,0 +1,43 @@
+#!/bin/bash
+
+if [ "$#" -ne 1 ]; then
+  echo "Usage: $0 <path_to_img>"
+  exit 1
+fi
+
+IMAGE="$1"
+cp "$IMAGE" "$HOME/.config/rofi/images/current_wallpaper.png"
+# Set wallpaper
+awww img "$IMAGE" \
+  --transition-type center \
+  --transition-step 1 \
+  --transition-fps 60
+
+# Generate pywal colors (optional but useful for terminals)
+wal -i "$IMAGE" -n -s -t -e
+
+# Generate Material You colors
+matugen image "$IMAGE" --source-color-index 0
+
+# Optional Neovim integration
+if [ -f "$HOME/.config/nvim/pywal/chadwal.py" ]; then
+  python3 "$HOME/.config/nvim/pywal/chadwal.py"
+fi
+
+# Optional Spotify theming
+if command -v pywal-spicetify >/dev/null 2>&1; then
+  pywal-spicetify Dribbblish
+fi
+
+# Reload Hyprland colors
+hyprctl reload
+
+# Reload Waybar
+pkill waybar
+waybar >/dev/null 2>&1 &
+
+# Reload SwayNC
+pkill swaync
+swaync >/dev/null 2>&1 &
+
+notify-send "Theme Applied" "Wallpaper and colors updated"

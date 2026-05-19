@@ -1,0 +1,124 @@
+/* ----------- 💫 Dynamic Material You Wlogout 💫 ----------- */
+/* Matugen + Hyprland compatible */
+
+@import "colors.css";
+
+window {
+    font-family: "JetBrains Nerd Font Mono";
+    font-size: 16pt;
+
+    color: @foreground;
+
+    background-color: alpha(@background, 0.35);
+}
+
+/* -----------------------------------------------------
+ * Buttons
+ * ----------------------------------------------------- */
+
+button {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 20%;
+
+    background-color: transparent;
+
+    border-radius: 36px;
+
+    margin: 12px;
+    padding: 20px;
+
+    border: 2px solid transparent;
+
+    transition:
+        background-size 0.3s ease,
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* -----------------------------------------------------
+ * Hover
+ * ----------------------------------------------------- */
+
+button:hover {
+    background-size: 48%;
+
+    background-color: alpha(@primary, 0.22);
+
+    border: 2px solid @primary;
+
+    box-shadow: 0 0 16px 2px alpha(@primary, 0.28);
+
+    color: transparent;
+}
+
+/* -----------------------------------------------------
+ * Focus
+ * ----------------------------------------------------- */
+
+button:focus {
+    box-shadow: none;
+
+    background-size: 20%;
+}
+
+/* -----------------------------------------------------
+ * Shutdown
+ * ----------------------------------------------------- */
+
+#shutdown {
+    background-image: image(url("./icons/power.png"));
+}
+
+#shutdown:hover {
+    background-image: image(url("./icons/power-hover.png"));
+}
+
+/* -----------------------------------------------------
+ * Logout
+ * ----------------------------------------------------- */
+
+#logout {
+    background-image: image(url("./icons/logout.png"));
+}
+
+#logout:hover {
+    background-image: image(url("./icons/logout-hover.png"));
+}
+
+/* -----------------------------------------------------
+ * Reboot
+ * ----------------------------------------------------- */
+
+#reboot {
+    background-image: image(url("./icons/restart.png"));
+}
+
+#reboot:hover {
+    background-image: image(url("./icons/restart-hover.png"));
+}
+
+/* -----------------------------------------------------
+ * Lock
+ * ----------------------------------------------------- */
+
+#lock {
+    background-image: image(url("./icons/lock.png"));
+}
+
+#lock:hover {
+    background-image: image(url("./icons/lock-hover.png"));
+}
+
+/* -----------------------------------------------------
+ * Hibernate
+ * ----------------------------------------------------- */
+
+#hibernate {
+    background-image: image(url("./icons/hibernate.png"));
+}
+
+#hibernate:hover {
+    background-image: image(url("./icons/hibernate-hover.png"));
+}
