@@ -122,3 +122,11 @@ button:focus {
 #hibernate:hover {
     background-image: image(url("./icons/hibernate-hover.png"));
 }
+
+#sleep {
+    background-image: image(url("./icons/sleep.png"));
+}
+
+#sleep:hover {
+    background-image: image(url("./icons/sleep-hover.png"));
+}
